@@ -12,11 +12,8 @@ const SITE_DATA = {
   bio: "主要从事自适应动态规划、Q-learning、最优控制、深度学习、微分博弈以及未知非线性系统智能控制等方面的研究。博士论文围绕未知连续时间非线性系统的自适应优化控制问题，构建了基于 Q-learning 的模型自由自适应动态规划控制框架，并在未知仿射非线性系统、马尔可夫跳变系统主从博弈、有限时域混合 H2/H∞ 控制以及未知非仿射非线性系统等方向开展研究。攻读博士学位期间发表 SCI 论文 12 篇，EI 会议论文 1 篇。",
 
   links: [
-    { label: "Email", url: "mailto:your_email@example.com" },
-    { label: "Google Scholar", url: "#" },
-    { label: "ORCID", url: "#" },
-    { label: "CV", url: "assets/CV.pdf" }
-  ],
+  { label: "yushuhang_zdh@sina.com", url: "mailto:yushuhang_zdh@sina.com" }
+],
 
   researchInterests: [
     "Adaptive Dynamic Programming",
